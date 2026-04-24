@@ -1,0 +1,18 @@
+{
+    "name": "adminos/placeholder",
+    "description": "Vendor namespace placeholder for ADMINOS. Not a functional package.",
+    "type": "library",
+    "license": "proprietary",
+    "homepage": "https://adminos.cz",
+    "support": {
+        "source": "https://github.com/AdminosCZ/placeholder",
+        "issues": "https://github.com/AdminosCZ/adminos/issues"
+    },
+    "authors": [
+        {
+            "name": "Rekoj.cz",
+            "email": "jakub@adminos.cz",
+            "homepage": "https://rekoj.cz"
+        }
+    ]
+}
